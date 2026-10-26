@@ -56,6 +56,8 @@ Some attacks **push** the target straight away from the attacker: the fighter's 
 ## Engagement
 
 - **Leaving** a square next to an enemy gives that enemy one free melee attack against you (once per enemy per move).
+- **Stepping up** next to an enemy is free, unless that enemy has **Sentinel** (a free attack, and a hit stops your move there) or **Feral Initiative** (a free attack that doesn't stop you) *(0.6.2+)*.
+- Each character gets one free attack (reaction) per round.
 - A **ranged or spell attack** made while an enemy stands next to you rolls with **disadvantage**.
 
 ## Area spells
