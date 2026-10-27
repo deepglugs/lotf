@@ -86,7 +86,7 @@ Spells are chosen on level up and added to your action list.
 | ![](assets/fireball_icon.webp) | Fireball | 3 | Large area fire damage. | 0.3.6+ |
 | ![](assets/web_barrage_icon.webp) | Web Barrage | 2 | Ensnares enemies. | 0.3.6+ |
 | ![](assets/chain_lightning_icon.webp) | Chain Lightning | 5 | Arcs to all enemies. Primary target takes **10d6** electric damage; others take **5d6**. Dexterity save for half. | 0.3.6+ |
-| ![](assets/sleet_storm_icon.webp) | Sleet Storm | 4 | AoE control: all enemies gain **Icy** + **Wet** for 5 turns. Icy = 30% chance to slip and lose a turn; Wet doubles Cold/Lightning damage taken. | 0.3.6+ |
+| ![](assets/sleet_storm_icon.webp) | Sleet Storm | 4 | AoE control: all enemies gain **Icy** + **Wet** for 5 turns. Icy = 30% chance to slip and lose a turn; Wet doubles Cold/Lightning damage taken. On the battle grid it also freezes its 5x5 for 3 rounds: double movement, and a Dexterity save to keep your footing walking onto it (fail: Prone, turn over) *(0.6.3+)*. | 0.3.6+ |
 
 ### Level 9
 | Icon | Spell | Energy | Description | Since |

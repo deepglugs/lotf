@@ -25,6 +25,8 @@ Each turn a character can move **1 + (DEX − 10) ÷ 4** squares (rounded down),
 
 Some effects add bonus movement on top.
 
+Movement is really a budget of points: a step costs 1, or 2 into **frozen ground** (see Tile conditions). The blue squares always show where your remaining points can take you.
+
 ### Dash *(0.6.1+)*
 
 **Dash** is on every character's action bar during grid fights. It costs no energy and uses one of your actions for the turn. In exchange you get your full move again on top of whatever you have left, so a turn's movement doubles. Squares you walked before dashing still count.
@@ -44,6 +46,21 @@ Some attacks **push** the target straight away from the attacker: the fighter's 
 - Being pushed is forced movement: it draws **no free attacks** and doesn't use the target's move.
 - Netted or Pinned targets are held in place and can't be pushed.
 - The combat log says how far ("pushed back 1 square") or that the target held its ground, and the token slides to its new square on the map.
+
+## Tile conditions *(0.6.3+)*
+
+Squares can carry conditions of their own, shown on the map. They last a number of rounds, count down at the start of each of their caster's turns (so everyone gets that many turns with them), and are gone when the fight ends. They are saved with the game mid-fight.
+
+### Frozen ground
+
+**Sleet Storm** freezes every square of its 5 x 5, empty ones too, for **3 rounds**. Frozen squares are drawn pale icy blue with a frosty rim and cracks. Casting it again over frozen squares refreshes them to 3 rounds (with the new cast's DC).
+
+- **Half movement:** each step *into* a frozen square costs 2 movement points. A 2-square character can make one icy step a turn; Dash still adds a full move.
+- **Slipping:** the first frozen square anyone walks onto during a move (allies and enemies alike) calls for a **Dexterity save** against the caster's spell save DC. On a failure they stop on that square, fall **Prone** (disadvantage on attacks, attackers have advantage, through their next turn) and **their turn ends**: no more moves or actions. One save per move; a later move that turn rolls again.
+- Being **pushed or pulled** onto ice (knock-back, Black Hole) never makes you slip, and neither does standing on it.
+- The **Icy** condition Sleet Storm puts on enemies who fail its Wisdom save is separate and works as before.
+- Enemies (and allies on Auto Battle) count the doubled cost, walk round ice when that costs them nothing extra, and only cross it when it buys them something.
+- Off the grid (classic layout) nothing freezes.
 
 ## Reach
 
@@ -68,7 +85,7 @@ Area spells hit a square area centred on the square you aim at; a few are centre
 |-------|------|
 | Fireball | 2 x 2 |
 | Web Barrage, Spore Cloud, Blizzard, Sand Storm | 3 x 3 |
-| Sleet Storm, Divine Wrath | 5 x 5 |
+| Sleet Storm, Divine Wrath | 5 x 5 (Sleet Storm also freezes it, see Tile conditions) |
 | Black Hole | 5 x 5; drags everyone caught to the centre and halves their movement for 3 turns *(0.6.3+)* |
 | Heavenfire Nova | 5 x 5 around the caster |
 | Leg Sweep (Fighter) | 3 x 3 around the caster |
@@ -77,4 +94,4 @@ Area spells hit a square area centred on the square you aim at; a few are centre
 | Semi-Automatic Shot (AR15, Euryale's rifle) | a line 1 column wide and 5 rows tall, aimed anywhere *(0.6.1+)* |
 | Volley, Suppressing Fire (Fighter) | 3 x 3, aimed anywhere in range *(0.6.1+)* |
 
-Exact values live in `combat_attacks.py` and `cold_movesets.py` (`splash_size`, `splash_self`, `reach`).
+Exact values live in `combat_attacks.py` and `cold_movesets.py` (`splash_size`, `splash_self`, `reach`). Tile conditions are `combat_grid.TileEffect` / `FrozenTile` (`tile_effects` on the grid).

@@ -84,7 +84,7 @@ Spells are chosen on level up and added to your action list.
 | ![](assets/fireball_icon.webp) | Fireball | — | Large area fire damage. | 0.3.6+ |
 | ![](assets/greater_heal_icon.webp) | Greater Heal | 6 (Heavenfire) | Heals target for **4d8 + Wisdom modifier x2**. Scaling with level. Reach 1 (adjacent ally) since 0.6.1. | 0.3.6+ |
 | ![](assets/blessed_strike_icon.webp) | Blessed Strike | 2 (Heavenfire) | Melee weapon hit + self-heal for **1d6 + Wisdom modifier**. | 0.3.6+ |
-| ![](assets/sleet_storm_icon.webp) | Sleet Storm | 4 | AoE control: all enemies gain **Icy** + **Wet** for 5 turns. Icy = 30% chance to slip and lose a turn; Wet doubles Cold/Lightning damage taken. | 0.3.6+ |
+| ![](assets/sleet_storm_icon.webp) | Sleet Storm | 4 | AoE control: all enemies gain **Icy** + **Wet** for 5 turns. Icy = 30% chance to slip and lose a turn; Wet doubles Cold/Lightning damage taken. On the battle grid it also freezes its 5x5 for 3 rounds: double movement, and a Dexterity save to keep your footing walking onto it (fail: Prone, turn over) *(0.6.3+)*. | 0.3.6+ |
 
 ### Level 7
 | Icon | Spell | Energy | Description | Since |
