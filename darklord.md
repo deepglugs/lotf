@@ -26,7 +26,7 @@ Chosen on level up and added to your action list.
 | Icon | Ability | Level | Energy | Description | Since |
 |------|---------|-------|--------|-------------|-------|
 | ![](assets/heat_icon.webp) | Heat | 2 | 2 | Kindles magical warmth in a target. Constitution save or become **Hot**: 1d5 heat damage/turn for 5 turns. | 0.4+ |
-| ![](assets/black_hole_icon.webp) | Black Hole | 14 | — | Tri-affinity capstone (requires all three affinities). | 0.4+ |
+| ![](assets/black_hole_icon.webp) | Black Hole | 14 | — | Tri-affinity capstone (requires all three affinities). 5 x 5 blast that drags enemies to its centre and halves their movement for 3 turns (0.6.3+). | 0.4+ |
 
 ---
 

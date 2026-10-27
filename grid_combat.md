@@ -67,8 +67,9 @@ Area spells hit a square area centred on the square you aim at; a few are centre
 | Spell | Area |
 |-------|------|
 | Fireball | 2 x 2 |
-| Web Barrage, Black Hole, Spore Cloud, Blizzard, Sand Storm | 3 x 3 |
+| Web Barrage, Spore Cloud, Blizzard, Sand Storm | 3 x 3 |
 | Sleet Storm, Divine Wrath | 5 x 5 |
+| Black Hole | 5 x 5; drags everyone caught to the centre and halves their movement for 3 turns *(0.6.3+)* |
 | Heavenfire Nova | 5 x 5 around the caster |
 | Leg Sweep (Fighter) | 3 x 3 around the caster |
 | Cleave (Fighter) | a line of 3 squares in front of or behind the caster |

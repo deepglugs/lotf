@@ -52,7 +52,7 @@ Chosen as the level-up option, one per level from those unlocked. Save DCs are *
 | L2 | ![](assets/heavenfire_blade_icon.webp) | Heavenfire Blade | 4 | 1d8 + Cha radiant, then burns 1d6 a turn for 3 turns | 0.6.0+ |
 | L3 | ![](assets/turn_the_profane_icon.webp) | Turn the Profane | 5 | Undead and demons: Wisdom save or **Turned** for 2 turns. Once per battle | 0.6.0+ |
 | L5 | ![](assets/guardians_oath_icon.webp) | Guardian's Oath | 3 | Half the damage an ally takes goes to you, for 3 turns | 0.6.0+ |
-| L14 | ![](assets/black_hole_icon.webp) | Black Hole | — | Tri-affinity capstone; needs all three affinities | 0.6.0+ |
+| L14 | ![](assets/black_hole_icon.webp) | Black Hole | — | Tri-affinity capstone; needs all three affinities. 5 x 5 blast that drags enemies to its centre and halves their movement for 3 turns (0.6.3+) | 0.6.0+ |
 
 ### ![](assets/call_judgement_icon.webp) Call Judgement *(L1 · 0.6.0+)*
 Call heaven's judgement on one enemy. It never misses. For 3 turns the target is **Judged**, and **every weapon hit against it, from anyone in the party**, deals an extra **1d6 radiant** (**2d6** from HolyKnight level 11). Cast it on whatever the party is focusing.
