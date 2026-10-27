@@ -47,6 +47,16 @@ Some attacks **push** the target straight away from the attacker: the fighter's 
 - Netted or Pinned targets are held in place and can't be pushed.
 - The combat log says how far ("pushed back 1 square") or that the target held its ground, and the token slides to its new square on the map.
 
+### Drop edges *(0.6.3+)*
+
+A few battle maps have a real drop painted along one edge of the floor. The first is the Chapter 4 Throne terrace, whose cliff over the Deep runs along the **last column**, behind the enemies' starting squares. Every other map's edges stay solid.
+
+- A push or drag carried past a drop edge sends the target **Over the Edge**: off the board onto the rock shelf below for one turn. Nobody can reach them and they take no action.
+- At the start of the turn after, they climb back up on the free square along that edge nearest where they went over, and the climb costs **1d6**.
+- It works for both sides. The party can shove the host over, and a party member who has got round onto the cliff side can be shoved over in turn.
+- Poseidon's **The Sea Stands Up** drags everyone in its band who fails a Dexterity save **two squares toward the cliff**, and over it from the last squares. His **Trident Sweep** shoves foes two squares straight away from him on a failed Strength save.
+- Off the grid (classic layout) there is no edge. The sea takes someone over only when they fail its save by 5 or more.
+
 ## Tile conditions *(0.6.3+)*
 
 Squares can carry conditions of their own, shown on the map. They last a number of rounds, count down at the start of each of their caster's turns (so everyone gets that many turns with them), and are gone when the fight ends. They are saved with the game mid-fight.
@@ -93,5 +103,8 @@ Area spells hit a square area centred on the square you aim at; a few are centre
 | River Surge (Kallirhoe) | a line 1 column wide and 4 rows tall, aimed anywhere *(0.6.1+)* |
 | Semi-Automatic Shot (AR15, Euryale's rifle) | a line 1 column wide and 5 rows tall, aimed anywhere *(0.6.1+)* |
 | Volley, Suppressing Fire (Fighter) | 3 x 3, aimed anywhere in range *(0.6.1+)* |
+| Trident Sweep (Poseidon) | a line of 3 squares in front of or behind him *(0.6.3+)* |
+| The Sea Stands Up (Poseidon) | a band 3 columns wide and the full depth of the field, aimed anywhere; then not again for two of his turns *(0.6.3+)* |
+| Earthshaker (Poseidon) | 5 x 5 around him; Prone on a failed Dexterity save, twice per battle *(0.6.3+)* |
 
-Exact values live in `combat_attacks.py` and `cold_movesets.py` (`splash_size`, `splash_self`, `reach`). Tile conditions are `combat_grid.TileEffect` / `FrozenTile` (`tile_effects` on the grid).
+Exact values live in `combat_attacks.py`, `cold_movesets.py` and `poseidon_movesets.py` (`splash_size`, `splash_dims`, `splash_self`, `reach`). Drop edges are `combat_grid.EDGE_MAPS`. Tile conditions are `combat_grid.TileEffect` / `FrozenTile` (`tile_effects` on the grid).

@@ -22,6 +22,13 @@ Full rest is used after combat or in safe locations where complete recovery is a
 character.rest()  # Triggers a full rest
 ```
 
+### Permanent conditions *(0.6.3+)*
+
+A few conditions never clear on rest. Two of them change what a rest can restore:
+
+- **Fragarach Wound** blocks all healing, so a rest restores energy but no HP. It is lifted in Chapter 4, when the Tongs of the First Fire draw the hammer's splinter out of Kallirhoe; from then on she heals and rests normally.
+- **Grey Scar** lowers maximum HP by 10% for good. Kallirhoe keeps it if nobody can close her wound properly after the drawing. Rests and heals fill her to the lowered maximum.
+
 ---
 
 ## Camp Rest
