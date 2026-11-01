@@ -34,8 +34,13 @@ Chosen on level up and added to your action list.
 
 Summons conjure a creature onto **your** side of the battle. The creature is
 **player-controlled** — you pick its action each turn, like a temporary party
-member — and it fights until it is slain or the battle ends. **Only one summon
-can be active at a time**: conjuring a new one dissolves the previous.
+member — and it fights until it is slain or the battle ends. **One summon of
+each kind can be active at a time** (since 0.6.5): a Raven, a Lesser Demon and
+a Demon Elite can all fight together, and casting a kind again dissolves only
+the earlier one of that kind.
+
+On the battle grid a summon appears **beside the Darklord on the side facing
+the enemy**, so it can act in the fight on its very first turn.
 
 Each tier meaningfully out-scales the last, and every creature's hit points and
 damage scale with the Darklord's level.
@@ -65,9 +70,10 @@ leaves enemies burning with the Hot condition).
 
 ## Tips
 
-- **Front-load your summon.** Because it fights until it dies, casting it early
-  maximizes the number of turns it acts. A summoned creature is effectively a
-  second body soaking hits and dealing damage every round.
+- **Front-load your summons.** Because each fights until it dies, casting them
+  early maximizes the number of turns they act. Every kind you have learned can
+  be on the field at once, so a high-level Darklord can field a small army of
+  bodies soaking hits and dealing damage every round.
 - **The Hellhound pairs with heat synergies.** Its Hot condition stacks
   chip damage on top of other fire effects.
 - **The Behemoth is a bodyguard.** Its huge HP pool draws enemy attacks away
