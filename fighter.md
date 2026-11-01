@@ -100,8 +100,8 @@ A second set for a fighter with a **bow or firearm**, unlocking at the same leve
 | L3 | ![](assets/crippling_shot_icon.webp) | Crippling Shot | Constitution | Slowed | 1 (2 from L11) | 0.6.1+ |
 | L3 | ![](assets/distracting_shot_icon.webp) | Distracting Shot | Wisdom | Confused, 2 turns | 2 (3 from L11) | 0.6.1+ |
 | L3 | ![](assets/pushing_shot_icon.webp) | Pushing Shot | Strength (weight-adjusted) | Pushed 1 square back (2 with Windforce) | 2 (3 from L11) | 0.6.1+ |
-| L5 | ![](assets/volley_icon.webp) | Volley | none | Full weapon damage to each enemy in a 3x3 area anywhere in range | 2 (3 from L11) | 0.6.1+ |
-| L7 | ![](assets/suppressing_fire_icon.webp) | Suppressing Fire | Dexterity | Half damage and Pinned, each enemy in a 3x3 area in range | 1 (2 from L15) | 0.6.1+ |
+| L5 | ![](assets/volley_icon.webp) | Volley | none | Full weapon damage to everyone in a 3x3 area anywhere in range (friend or foe, 0.6.5+) | 2 (3 from L11) | 0.6.1+ |
+| L7 | ![](assets/suppressing_fire_icon.webp) | Suppressing Fire | Dexterity | Half damage and Pinned, everyone in a 3x3 area in range (friend or foe, 0.6.5+) | 1 (2 from L15) | 0.6.1+ |
 
 ### ![](assets/pinning_shot_icon.webp) Pinning Shot *(L1 · 0.6.1+)*
 Nail a sleeve or a boot to the ground. On a failed **Dexterity** save the target is **Pinned**. No weight check: a shot pins a giant's hem as well as a man's.

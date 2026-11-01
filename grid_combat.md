@@ -91,6 +91,8 @@ Squares can carry conditions of their own, shown on the map. They last a number 
 
 Area spells hit a square area centred on the square you aim at; a few are centred on the caster instead.
 
+**Friendly fire** *(0.6.5+)*: a damaging blast hits **everyone** standing in its area, friend or foe. An aimed blast that covers your own square hits you too; one centred on the caster (Heavenfire Nova, Forge Flame, Earthshaker) never hurts the caster. This covers Fireball, Blizzard, Sand Storm, Lightning Storm, Divine Wrath, Black Hole, Heavenfire Nova, Devouring Maw, Spore Cloud, River Surge, the fighter's Volley and Suppressing Fire, and the boss blasts. Melee sweeps (Cleave, Leg Sweep, Trident Sweep), Chain Lightning, Semi-Automatic Shot, and blasts that only apply a condition (Sleet Storm, Web Barrage) still hit only enemies. AI casters aim to keep their own side out of a blast, and will not cast one that catches as many friends as foes.
+
 | Spell | Area |
 |-------|------|
 | Fireball | 2 x 2 |
@@ -101,7 +103,7 @@ Area spells hit a square area centred on the square you aim at; a few are centre
 | Leg Sweep (Fighter) | 3 x 3 around the caster |
 | Cleave (Fighter) | a line of 3 squares in front of or behind the caster |
 | River Surge (Kallirhoe) | a line 1 column wide and 4 rows tall, aimed anywhere *(0.6.1+)* |
-| Semi-Automatic Shot (AR15, Euryale's rifle) | a line 1 column wide and 5 rows tall, aimed anywhere *(0.6.1+)* |
+| Semi-Automatic Shot (AR15, Euryale's rifle) | not an area since 0.6.5: pick up to **6 enemies** one by one, then Fire (the AI takes its target plus the nearest others); allies are never hit |
 | Volley, Suppressing Fire (Fighter) | 3 x 3, aimed anywhere in range *(0.6.1+)* |
 | Trident Sweep (Poseidon) | a line of 3 squares in front of or behind him *(0.6.3+)* |
 | The Sea Stands Up (Poseidon) | a band 3 columns wide and the full depth of the field, aimed anywhere; then not again for two of his turns *(0.6.3+)* |

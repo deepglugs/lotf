@@ -37,7 +37,7 @@ Each level-up you pick one option; already-learned spells are not offered again.
 
 | Icon | Spell | Energy | Description | Since |
 |------|-------|--------|-------------|-------|
-| ![](assets/sand_storm_icon.webp) | Sand Storm | 3 | 1d6 physical to every enemy in a **3x3** area *(0.6.1+)*. A failed **Constitution** save leaves them **Sand-Blinded** for 2 turns: disadvantage on their attacks, advantage on attacks against them (Constitution 12 each turn to clear it). | 0.5.4+ |
+| ![](assets/sand_storm_icon.webp) | Sand Storm | 3 | 1d6 physical to everyone in a **3x3** area *(friend or foe, 0.6.5+)* *(0.6.1+)*. A failed **Constitution** save leaves them **Sand-Blinded** for 2 turns: disadvantage on their attacks, advantage on attacks against them (Constitution 12 each turn to clear it). | 0.5.4+ |
 
 ### Level 3
 
@@ -61,7 +61,7 @@ Each level-up you pick one option; already-learned spells are not offered again.
 
 | Icon | Spell | Energy | Description | Since |
 |------|-------|--------|-------------|-------|
-| ![](assets/blizzard_icon.webp) | Blizzard | 8 | 8d8 cold to every enemy in a **3x3** area *(0.6.1+)* (+1d8 for every 3 levels past 9), **Constitution** save for half; Icy for 3 turns on a fail. | 0.5.4+ |
+| ![](assets/blizzard_icon.webp) | Blizzard | 8 | 8d8 cold to everyone in a **3x3** area *(friend or foe, 0.6.5+)* *(0.6.1+)* (+1d8 for every 3 levels past 9), **Constitution** save for half; Icy for 3 turns on a fail. | 0.5.4+ |
 
 ## Harvest Druid Spells (Level Options) *(0.6.1+)*
 
