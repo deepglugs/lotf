@@ -47,11 +47,13 @@ damage scale with the Darklord's level.
 
 | Icon | Summon | Level | Energy | Creature | Attacks | Since |
 |------|--------|-------|--------|----------|---------|-------|
-| ![](assets/summon_raven_icon.webp) | Summon Raven | 2 | 2 | **Raven** — fragile, fast familiar (high initiative, low HP). | Raking Peck (1d4 physical). | 0.4+ |
-| ![](assets/summon_lesser_demon_icon.webp) | Summon Lesser Demon | 5 | 3 | **Lesser Demon** — a clawed melee brute. | Demonic Claws (1d8 physical). | 0.4+ |
-| ![](assets/summon_demon_elite_icon.webp) | Summon Demon Elite | 9 | 5 | **Demon Elite** — durable and versatile. | Savage Rend (2d6 physical) + Infernal Bolt (2d6 heat). | 0.4+ |
-| ![](assets/summon_behemoth_icon.webp) | Summon Behemoth | 13 | 7 | **Behemoth** — enormous HP, a slow wall of muscle. | Crushing Slam (2d10 physical). | 0.4+ |
-| ![](assets/summon_hellhound_icon.webp) | Summon Hellhound | 13 | 6 | **Hellhound** — the fire-specialist capstone. | Searing Bite (2d8 heat) + Hellfire Breath (2d6 heat, applies **Hot**). | 0.4+ |
+| ![](assets/summon_raven_icon.webp) | Summon Raven | 2 | 4 | **Raven** — fragile, fast familiar (high initiative, low HP). | Raking Peck (1d4 physical). | 0.4+ |
+| ![](assets/summon_lesser_demon_icon.webp) | Summon Lesser Demon | 5 | 8 | **Lesser Demon** — a clawed melee brute. | Demonic Claws (1d8 physical). | 0.4+ |
+| ![](assets/summon_demon_elite_icon.webp) | Summon Demon Elite | 9 | 12 | **Demon Elite** — durable and versatile. | Savage Rend (2d6 physical) + Infernal Bolt (2d6 heat). | 0.4+ |
+| ![](assets/summon_behemoth_icon.webp) | Summon Behemoth | 13 | 18 | **Behemoth** — enormous HP, a slow wall of muscle. | Crushing Slam (2d10 physical). | 0.4+ |
+| ![](assets/summon_hellhound_icon.webp) | Summon Hellhound | 13 | 16 | **Hellhound** — the fire-specialist capstone. | Searing Bite (2d8 heat) + Hellfire Breath (2d6 heat, applies **Hot**). | 0.4+ |
+
+*(0.6.6+)* Summons cost about two-thirds of your Chaos at the level they unlock, so early on a summon is the plan for the fight; they get relatively cheaper as you level. Your **Intelligence modifier** is added to each summon's max HP (once) and to the damage of every hit it lands.
 
 The two level-13 summons are parallel picks: choose the **Behemoth** for a
 physical bruiser, or the **Hellhound** for a fire build (its Hellfire Breath
@@ -61,8 +63,7 @@ leaves enemies burning with the Hot condition).
 
 - Summons are **combat-scoped**: they never join your permanent party and do
   not persist between fights.
-- All summon abilities cost energy from **any** affinity pool, so any Darklord
-  build can cast them.
+- All summon abilities cost **Chaos** energy.
 - Natural attacks add the creature's Strength modifier and double their dice on
   a critical hit, just like a weapon strike.
 
