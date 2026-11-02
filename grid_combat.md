@@ -23,7 +23,7 @@ Each turn a character can move **1 + (DEX − 10) ÷ 4** squares (rounded down),
 | 18–21 | 3 |
 | 22+ | 4 |
 
-Some effects add bonus movement on top.
+Some effects add bonus movement on top: the **Mobile** feat gives +1 square *(0.6.6+)*, and a few bosses are Fleet-Footed.
 
 Movement is really a budget of points: a step costs 1, or 2 into **frozen ground** (see Tile conditions). The blue squares always show where your remaining points can take you.
 
