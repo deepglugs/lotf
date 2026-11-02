@@ -13,7 +13,7 @@ Automatically granted at the listed level.
 | Level | Feature | Notes | Since |
 |-------|---------|-------|-------|
 | 1 | Absorb Pain | Self-sustain / damage mitigation. | 0.4+ |
-| 2 | Seduce, Command | Control abilities (Seduce from the Lust kit, Command debuff). | 0.4+ |
+| 2 | Seduce, Command | Control abilities: Seduce stuns a target that fails a Wisdom save, and costs **Chaos**, not Lust *(0.6.6+; a Succubus/Dark Lord keeps the Lust version)*. Command is a debuff. | 0.4+ |
 | 5 | Extra Attack | An additional attack action per turn. | 0.4+ |
 | — | Chaos Rage | Granted only when multiclassed with Barbarian. | 0.4+ |
 
