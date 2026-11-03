@@ -70,7 +70,7 @@ Squares can carry conditions of their own, shown on the map. They last a number 
 - Being **pushed or pulled** onto ice (knock-back, Black Hole) never makes you slip, and neither does standing on it.
 - The **Icy** condition Sleet Storm puts on enemies who fail its Wisdom save is separate and works as before.
 - Enemies (and allies on Auto Battle) count the doubled cost, walk round ice when that costs them nothing extra, and only cross it when it buys them something.
-- **Fliers ignore tile conditions** *(0.6.6+)*: Pegasus, the Dark Lord's Summoned Raven and the Furies (Alecto, Megaera, Tisiphone and their fury girls) pay normal cost on frozen ground, never slip, and are never soaked by wet ground.
+- **Fliers ignore tile conditions** *(0.6.6+)*: Pegasus, the Dark Lord's Summoned Raven, the Olympian War Angels and the Furies (Alecto, Megaera, Tisiphone and their fury girls) pay normal cost on frozen ground, never slip, and are never soaked by wet ground.
 - Off the grid (classic layout) nothing freezes.
 
 ## Reach
