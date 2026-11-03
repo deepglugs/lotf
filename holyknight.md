@@ -51,7 +51,7 @@ Chosen as the level-up option, one per level from those unlocked. Save DCs are *
 | L1 | ![](assets/call_judgement_icon.webp) | Call Judgement | 3 | Target is **Judged** for 3 turns: every weapon hit on it adds 1d6 radiant (2d6 from L11) | 0.6.0+ |
 | L2 | ![](assets/heavenfire_blade_icon.webp) | Heavenfire Blade | 4 | 1d8 + Cha radiant, then burns 1d6 a turn for 3 turns | 0.6.0+ |
 | L3 | ![](assets/turn_the_profane_icon.webp) | Turn the Profane | 5 | Undead and demons: Wisdom save or **Turned** for 2 turns. Once per battle | 0.6.0+ |
-| L5 | ![](assets/guardians_oath_icon.webp) | Guardian's Oath | 3 | Half the damage an ally takes goes to you, for 3 turns | 0.6.0+ |
+| L5 | ![](assets/guardians_oath_icon.webp) | Guardian's Oath | 3 | Half the damage an ally takes goes to you, until your next rest (one oath at a time) | 0.6.0+ |
 | L14 | ![](assets/black_hole_icon.webp) | Black Hole | — | Tri-affinity capstone; needs all three affinities. 5 x 5 blast that drags enemies to its centre and halves their movement for 3 turns (0.6.3+) | 0.6.0+ |
 
 ### ![](assets/call_judgement_icon.webp) Call Judgement *(L1 · 0.6.0+)*
@@ -64,7 +64,7 @@ Set your blade alight and strike (a normal attack roll). On a hit it deals **1d8
 Blaze with holy light. Every **undead and demon** enemy makes a Wisdom save or is **Turned** for 2 turns: it cowers and can't act, with a Wisdom save at the end of each turn to break free. Other enemies are unaffected, and the button greys out when there are no undead or demons. **Once per battle.**
 
 ### ![](assets/guardians_oath_icon.webp) Guardian's Oath *(L5 · 0.6.0+)*
-Swear to shield an ally (not yourself) for 3 turns. **Half of all damage they take goes to you instead**, as long as you're standing. If you fall, the oath stops protecting them.
+Swear to shield an ally (not yourself) until your next rest *(0.6.6+; was 3 turns)*. **Half of all damage they take goes to you instead**, as long as you're standing. If you fall, the oath stops protecting them until you're back up. One oath at a time: swearing a new one releases the last.
 
 ---
 
