@@ -89,7 +89,7 @@ One great swing through a **line of three squares**, either the three in front o
 A wide, low sweep through the **3x3 area centred on you** (since 0.6.1; in 0.6.0 it hit every enemy) (every square next to you). Rolls to hit each enemy there separately; each one hit takes **half** weapon damage and, on a failed **Dexterity** save (adjusted for weight), is knocked **Prone**.
 
 ### ![](assets/prone_icon.webp) Prone (condition) *(0.6.0+)*
-Knocked to the ground through its next turn: **disadvantage on its attack rolls**, and **all attacks against it have advantage**.
+Knocked to the ground through its next turn: **disadvantage on its attack rolls**, and **every attack against it hits as a critical** *(0.6.6+; before, attacks only had advantage)*.
 
 ### Ranged maneuvers *(0.6.1+)*
 A second set for a fighter with a **bow or firearm**, unlocking at the same levels and offered alongside the melee set (one pick per level from either). They **need a ranged weapon equipped** and are greyed out with a blade, club or bare hands, just as the melee set is greyed out with a bow. Same save DC and the same per-battle refresh. Shots reach any square; a shot taken with an enemy next to you rolls with disadvantage, like any ranged attack.
@@ -152,9 +152,9 @@ Generic feats are available at levels **4, 8, 12, and 16**.
 - **Burst of Speed** (Action Surge) is a massive burst turn — you effectively double your actions. It recharges every battle, so spend it in *every* fight; save it only for the right turn within the fight, ideally early while there are still several enemies to spend the extra actions on.
 - **Renewed Life** is your only recovery tool. Use it proactively when you drop below ~40% HP, not as a last resort when you're near death.
 - The Fighter has the **best action economy** in the game at level 20 with 3 extra attacks. In the late game, you can outright kill enemies in a single turn with a strong weapon.
-- **Open, then punish.** Trip or stun the most dangerous enemy first, then hit it with everything: advantage from Prone plus Exploit Opening's bonus die stack on every swing — yours and your allies'.
+- **Open, then punish.** Trip or stun the most dangerous enemy first, then hit it with everything: Prone turns every swing into a critical, and Exploit Opening's bonus die stacks on top — yours and your allies'.
 - **Cleave** wants enemies lined up: step so two or three foes stand in the column in front of (or behind) you, then swing. Full damage on every hit makes it your best multi-target damage.
-- **Leg Sweep** shines when you are surrounded: step into the middle of a group, and everyone next to you knocked Prone gives the entire party advantage for a turn.
+- **Leg Sweep** shines when you are surrounded: step into the middle of a group, and everyone next to you knocked Prone takes a critical from every attack the party makes for a turn.
 - **Archers:** pin the biggest threat with Pinning Shot before it reaches the line, and Volley a cluster. Pinned gives the whole party advantage and holds it out of melee.
 - **Pushing Shot** peels an enemy off a wounded ally, or knocks a brute back out of reach so it has to spend its move closing again. With Windforce every arrow already pushes a square, so Pushing Shot sends them two.
 - Spend your maneuvers every fight. They refresh at the start of each battle, so hoarding them gains nothing.
