@@ -89,7 +89,7 @@ One great swing through a **line of three squares**, either the three in front o
 A wide, low sweep through the **3x3 area centred on you** (since 0.6.1; in 0.6.0 it hit every enemy) (every square next to you). Rolls to hit each enemy there separately; each one hit takes **half** weapon damage and, on a failed **Dexterity** save (adjusted for weight), is knocked **Prone**.
 
 ### ![](assets/prone_icon.webp) Prone (condition) *(0.6.0+)*
-Knocked to the ground until the start of its next turn, when it gets back up: **every attack against it hits as a critical** *(0.6.6+; before, attacks only had advantage)*.
+Knocked to the ground until the start of its next turn, when it gets back up (on the battle grid that costs 1 square of its movement): **every attack against it hits as a critical** *(0.6.6+; before, attacks only had advantage)*.
 
 ### Ranged maneuvers *(0.6.1+)*
 A second set for a fighter with a **bow or firearm**, unlocking at the same levels and offered alongside the melee set (one pick per level from either). They **need a ranged weapon equipped** and are greyed out with a blade, club or bare hands, just as the melee set is greyed out with a bow. Same save DC and the same per-battle refresh. Shots reach any square; a shot taken with an enemy next to you rolls with disadvantage, like any ranged attack.
