@@ -86,12 +86,12 @@ Spells are chosen on level up and added to your action list.
 | ![](assets/fireball_icon.webp) | Fireball | 3 | Large area fire damage. | 0.3.6+ |
 | ![](assets/web_barrage_icon.webp) | Web Barrage | 2 | Ensnares enemies. | 0.3.6+ |
 | ![](assets/chain_lightning_icon.webp) | Chain Lightning | 5 | Arcs to all enemies. Primary target takes **10d6** electric damage; others take **5d6**. Dexterity save for half. | 0.3.6+ |
-| ![](assets/sleet_storm_icon.webp) | Sleet Storm | 4 | AoE control: all enemies gain **Icy** + **Wet** for 5 turns. Icy = 30% chance to slip and lose a turn; Wet doubles Cold/Lightning damage taken. On the battle grid it also freezes its 5x5 for 3 rounds: double movement, and a Dexterity save to keep your footing walking onto it (fail: Prone, turn over) *(0.6.3+)*. | 0.3.6+ |
+| ![](assets/sleet_storm_icon.webp) | Sleet Storm | 4 | AoE control: enemies in the 5x5 are **Wet** for 5 turns (2 on a Wisdom save); Wet doubles Cold/Lightning damage taken. The 5x5 freezes for 3 rounds: double movement, and a Dexterity save to keep your footing walking onto it (fail: Prone, turn over) *(0.6.3+)*. It no longer applies **Icy** *(0.6.7+)*. | 0.3.6+ |
 
 ### Level 9
 | Icon | Spell | Energy | Description | Since |
 |------|-------|--------|-------------|-------|
-| ![](assets/blizzard_icon.webp) | Blizzard | 8 | AoE nuke: **8d8** cold damage to everyone in a **3x3** area *(friend or foe, 0.6.5+)* (Constitution save for half; scales +1d8 per 3 levels past 9). Those who fail are left **Icy** for 3 turns. Devastating after Sleet Storm's Wet. The area is one square smaller than Sleet Storm's *(0.6.1+)*. | 0.3.12+ |
+| ![](assets/blizzard_icon.webp) | Blizzard | 8 | AoE nuke: **8d8** cold damage to everyone in a **3x3** area *(friend or foe, 0.6.5+)* (Constitution save for half; scales +1d8 per 3 levels past 9). Meltwater in the area freezes back into ice *(0.6.7+; it used to leave Icy)*. Devastating after Sleet Storm's Wet. The area is one square smaller than Sleet Storm's *(0.6.1+)*. | 0.3.12+ |
 
 ---
 

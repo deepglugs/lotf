@@ -54,9 +54,9 @@ paid from any affinity pool.
 | ![](assets/command_icon.webp) | Command | 3 | 1 Any | Wisdom save or be **Stunned** for 2 turns. | 0.4.96+ |
 | ![](assets/glacial_strike_icon.webp) | Glacial Strike | 3 | 2 Any | Weapon attack with added scaling cold damage. If the target fails a Constitution save you gain a **Glacial Shield**. Melee weapon only *(0.6.1+)*. | 0.4.96+ |
 | ![](assets/transform_icon.webp) | Transform | 3 | — | Change your own sex — male, female or futa. **Camp only**: cast between fights, never in combat (see below). | 0.4.97+ |
-| ![](assets/sleet_storm_icon.webp) | Sleet Storm | 5 | 5 Any | Every enemy makes a Wisdom save or is **Wet** and **Icy** for 5 turns (2 turns on a success). Icy targets have a 30% chance each turn to slip and lose their action. On the battle grid it also freezes its 5x5 for 3 rounds: double movement, and a Dexterity save to keep your footing walking onto it (fail: Prone, turn over) *(0.6.3+)*. | 0.4.96+ |
+| ![](assets/sleet_storm_icon.webp) | Sleet Storm | 5 | 5 Any | Every enemy in the 5x5 makes a Wisdom save or is **Wet** for 5 turns (2 turns on a success). The 5x5 freezes for 3 rounds: double movement, and a Dexterity save to keep your footing walking onto it (fail: Prone, turn over) *(0.6.3+)*. It no longer applies **Icy** *(0.6.7+)*. | 0.4.96+ |
 | ![](assets/succubus_invisibility_icon.webp) | Succubus Invisibility | 5 | 2 Lust | Become **Invisible** for 3 turns (see below). | 0.4.96+ |
-| ![](assets/blizzard_icon.webp) | Blizzard | 9 | 8 Any | 8d8 cold damage to everyone in a **3x3** area *(friend or foe, 0.6.5+)* *(0.6.1+)* (Constitution save for half). Those who fail are **Icy** for 3 turns. | 0.4.96+ |
+| ![](assets/blizzard_icon.webp) | Blizzard | 9 | 8 Any | 8d8 cold damage to everyone in a **3x3** area *(friend or foe, 0.6.5+)* *(0.6.1+)* (Constitution save for half). Meltwater in the area freezes back into ice *(0.6.7+; it used to leave Icy)*. | 0.4.96+ |
 | ![](assets/black_hole_icon.webp) | Black Hole | 14 | Lust + Chaos + Heavenfire | Tri-affinity capstone (requires all three affinities). Psychic and chaos damage to every enemy; all are **Slowed**. | 0.4.96+ |
 
 ---

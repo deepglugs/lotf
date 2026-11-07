@@ -68,7 +68,7 @@ Squares can carry conditions of their own, shown on the map. They last a number 
 - **Half movement:** each step *into* a frozen square costs 2 movement points. A 2-square character can make one icy step a turn; Dash still adds a full move.
 - **Slipping:** the first frozen square anyone walks onto during a move (allies and enemies alike) calls for a **Dexterity save** against the caster's spell save DC. On a failure they stop on that square, fall **Prone** (every attack against them is a critical hit until the start of their next turn, and getting up costs 1 square of that turn's movement) and **their turn ends**: no more moves or actions. One save per move; a later move that turn rolls again.
 - Being **pushed or pulled** onto ice (knock-back, Black Hole) never makes you slip, and neither does standing on it.
-- The **Icy** condition Sleet Storm puts on enemies who fail its Wisdom save is separate and works as before.
+- Sleet Storm no longer puts the **Icy** condition on anyone *(0.6.7+)*: the frozen squares do the slipping. **Blizzard** freezes meltwater squares in its 3x3 back into ice, at its own DC *(0.6.7+)*.
 - Enemies (and allies on Auto Battle) count the doubled cost, walk round ice when that costs them nothing extra, and only cross it when it buys them something.
 - **Fliers ignore tile conditions** *(0.6.6+)*: Pegasus, the Dark Lord's Summoned Raven, the Olympian War Angels and the Furies (Alecto, Megaera, Tisiphone and their fury girls) pay normal cost on frozen ground, never slip, and are never soaked by wet ground.
 - Off the grid (classic layout) nothing freezes.

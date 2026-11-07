@@ -43,7 +43,7 @@ Each level-up you pick one option; already-learned spells are not offered again.
 
 | Icon | Spell | Energy | Description | Since |
 |------|-------|--------|-------------|-------|
-| ![](assets/sleet_storm_icon.webp) | Sleet Storm | 5 | Every enemy makes a **Wisdom** save: Icy and Wet for 5 turns on a fail, 2 on a success. Icy: 30% chance to slip and lose a turn. Wet: double cold and lightning damage. On the battle grid it also freezes its 5x5 for 3 rounds: double movement, and a Dexterity save to keep your footing walking onto it (fail: Prone, turn over) *(0.6.3+)*. | 0.5.4+ |
+| ![](assets/sleet_storm_icon.webp) | Sleet Storm | 5 | Every enemy in the 5x5 makes a **Wisdom** save: Wet for 5 turns on a fail, 2 on a success (double cold and lightning damage). It no longer applies **Icy** *(0.6.7+)*. On the battle grid it also freezes its 5x5 for 3 rounds: double movement, and a Dexterity save to keep your footing walking onto it (fail: Prone, turn over) *(0.6.3+)*. | 0.5.4+ |
 
 ### Level 5
 
