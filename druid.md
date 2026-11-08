@@ -55,7 +55,7 @@ Each level-up you pick one option; already-learned spells are not offered again.
 
 | Icon | Spell | Energy | Description | Since |
 |------|-------|--------|-------------|-------|
-| ![](assets/plague_storm_icon.webp) | Plague Storm | 6 | A locust swarm: 3d6 poison to every enemy, and a failed **Constitution** save leaves them **Poisoned** for 3 turns (1d4 poison per turn). | 0.5.4+ |
+| ![](assets/plague_storm_icon.webp) | Plague Storm | 6 | A locust swarm over an aimed **5x5** (Sleet Storm's size; it hits allies in it too): 3d6 poison to each enemy in it, and a failed **Constitution** save leaves them **Poisoned** for 3 turns (1d4 poison per turn). | 0.5.4+ |
 
 ### Level 9
 
