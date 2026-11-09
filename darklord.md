@@ -55,6 +55,10 @@ damage scale with the Darklord's level.
 
 *(0.6.6+)* Summons cost about two-thirds of your Chaos at the level they unlock, so early on a summon is the plan for the fight; they get relatively cheaper as you level. Your **Intelligence modifier** is added to each summon's max HP (once) and to the damage of every hit it lands.
 
+On the battle grid the **Demon Elite**, **Behemoth** and **Hellhound** move
+**2 extra squares** a turn (0.6.7+): with one action a turn they could not keep up on the
+large late-game grids. The Raven and the Lesser Demon move as usual.
+
 The two level-13 summons are parallel picks: choose the **Behemoth** for a
 physical bruiser, or the **Hellhound** for a fire build (its Hellfire Breath
 leaves enemies burning with the Hot condition).
