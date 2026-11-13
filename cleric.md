@@ -103,7 +103,7 @@ Spells are chosen on level up and added to your action list.
 
 | Affinity | Icon | Spell | Energy | Description | Since |
 |----------|------|-------|--------|-------------|-------|
-| Heavenfire | ![](assets/sacred_temptation_icon.webp) | Sacred Temptation | 0 (Lust) | Divine temptation that inflicts Horny. Charisma save to resist. | 0.3.6+ |
+| Heavenfire | ![](assets/sacred_temptation_icon.webp) | Sacred Temptation | 0 (Lust) | Divine temptation: a Charisma save, or 2 stacks of Horny. | 0.3.6+ |
 
 ---
 

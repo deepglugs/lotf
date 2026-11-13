@@ -139,36 +139,39 @@ Upgraded affinity abilities, also chosen as level options at level 14+.
 
 ## The Horny Condition (Lust Affinity Mechanic)
 
-When a target is inflicted with **Horny**, they enter a multi-turn battle of lust:
+When a target is inflicted with **Horny**, they enter a multi-turn battle of lust. *(Reworked in 0.6.9+.)*
 
-### Horny Mechanics:
-- **Disadvantage on attack rolls** — Overwhelming distraction
-- **+1 Lust energy per turn** — Passive lust energy recovery (benefits enemies too!)
-- **-1 to Wisdom checks and saving throws per Horny level** — lust clouds judgement
-- **Wisdom saving throw each turn** — DC 10 + horny_level, made with that penalty. Success reduces horny_level by 1, so a deep Horny is much harder to shake than a light one.
-- **Horny level stacks** — Reapplying Horny increases the level instead of resetting it
+### Applying Horny
+- **One stack per failed save.** Lust Rage, Masturbate and Sorcerous Charm add 1 stack; **Sacred Temptation** (a paid single-target spell) adds 2.
+- **Save DC:** 8 + Charisma modifier + level / 4, **+ Succubus class level / 4**. A seasoned succubus is harder to resist.
+- Foes immune to Horny skip the save entirely.
 
-### Masturbate (Forced Action at Low Horny Levels) *(0.3.6+)*
-When horny, the target has a chance each turn to be forced to **Masturbate** (becomes their action):
-- **Grants 1d3 lust energy** to the affected character
-- No energy cost
-- Chance **increases** with horny level: 1/5 at level 1, 1/4 at level 2, 1/3 at level 3, 1/2 at level 4
-- Also makes a Charisma-based saving throw (DC 8 + Cha mod + L/4) against **all enemies** — failures inflict Horny on them
+### Horny Mechanics
+- **Disadvantage on attack rolls** — overwhelming distraction
+- **+1 Lust energy per turn** — passive lust energy recovery (benefits enemies too!)
+- **-1 to Wisdom checks and saving throws per stack** — lust clouds judgement
+- **Shaking it off:** each turn, a Wisdom save **against the same DC that inflicted it** sheds a stack (made with that penalty). Horny from a powerful succubus is harder to shake.
+- **Stacks add up** — reapplying Horny adds stacks; the harder DC is the one to beat.
 
-### Orgasm (Forced Action at Horny Level 5+) *(0.3.6+)*
-When horny_level reaches **5+**, the target is **forced to Orgasm** instead of their normal action:
-- **Restores 2-5 lust energy** for the affected character
-- **Restores 5-10 lust energy** for ALL allies and enemies nearby
-- **Removes Horny** from the affected character
-- **Inflicts Post Nut Clarity** on the affected character
+### Masturbate (Forced Action)
+While Horny, there is a chance each turn to be **forced to Masturbate**: 1 in (Orgasm threshold + 1 − stacks). An ordinary target with 1 stack is forced 1 time in 5; a Succubus 12 only 1 time in 9.
+- **Grants 1d3 lust energy** to the affected character, no energy cost
+- **Spreads:** every enemy makes a Wisdom save against the masturbator's Horny DC, and failures gain a stack
+
+### Orgasm (Forced Action at the Threshold)
+At **5 stacks, + Succubus class level / 3** (stamina: a Succubus 12 lasts to 9), the target is **forced to Orgasm**:
+- **Restores 2-5 lust energy** for the affected character, and splashes lust energy to everyone nearby with a Lust affinity
+- **Removes Horny** and **inflicts Post Nut Clarity**
 - **50% chance to inflict Wet** on a random nearby character
 
-### Post Nut Clarity (Condition) *(0.3.6+)*
-After Orgasm, the affected character gains Post Nut Clarity:
-- **Disadvantage on Constitution checks**
-- **Advantage on Intelligence checks**
-- **Permanent until rest** — doesn't clear between turns
-- Clears naturally when resting
+### Post Nut Clarity (Condition)
+After an Orgasm:
+- **Refractory period: immune to Horny for 2 turns**, then **advantage on saves against Horny** until rest
+- **Disadvantage on Constitution checks**, **advantage on Intelligence checks**
+- Lasts until rest
+
+### The Orgy Ending
+If **every living enemy has climaxed in this fight** and is still in Post Nut Clarity, they lose all interest in fighting: **the fight is won**, with full XP and loot. If **the whole party** is spent, **the fight is lost**. Only climaxes in the current fight count. Boss and story fights never end this way.
 
 ---
 
@@ -185,6 +188,6 @@ Generic feats are available at levels **4, 8, 12, and 16**.
 - **Chaos Bolt** is deceptively strong: the random damage type can bypass resistances, and matching dice trigger a free bounce for double the damage.
 - **Chain Lightning** (L5) is your best multi-enemy nuke at 5 energy — save it for grouped enemies.
 - **Affinity choices matter.** Pick your affinity infusion (L6) and mastery (L14) based on your playstyle: Heavenfire for sustained damage/lifesteal, Lust for crowd control and lust energy generation, Chaos for high-variance burst.
-- **Sorcerous Charm stacking** (L6 Lust) is powerful — stack Horny high enough and enemies are forced to Orgasm, restoring energy for the whole battlefield. Use it when you need to disrupt enemy actions and gain lust energy.
-- **Post Nut Clarity is a setup tool** — After an Orgasm, affected enemies have disadvantage on Constitution checks, making them vulnerable to crowd control. Exploit this window.
+- **Sorcerous Charm stacking** (L6 Lust) adds a stack per failed save — push enemies to their Orgasm threshold to cost them turns, and spend a whole group for the orgy ending.
+- **Post Nut Clarity is a setup tool** — after an Orgasm, affected enemies have disadvantage on Constitution checks, but they are immune to Horny for 2 turns, so switch to other crowd control in that window.
 - **Metamagic: Empowered** (L3) quietly improves every spell you cast for the rest of the game — its reroll effect prevents wasted low dice rolls.
