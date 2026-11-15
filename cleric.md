@@ -89,7 +89,7 @@ Spells are chosen on level up and added to your action list.
 ### Level 7
 | Icon | Spell | Energy | Description | Since |
 |------|-------|--------|-------------|-------|
-| ![](assets/holy_word_icon.webp) | Holy Word | 6 (Heavenfire) | All enemies take **Nd8 + Wisdom modifier** radiation damage (N scales as `2 + level/5`). Enemies who fail a Wisdom save are **Stunned for 1 turn**. | 0.3.6+ |
+| ![](assets/holy_word_icon.webp) | Holy Word | 6 (Heavenfire) | Aimed **3x3 area** on the battle grid: everyone in it takes **Nd8 + Wisdom modifier** radiation damage (N scales as `2 + level/5`), allies included. Those who fail a Wisdom save are **Stunned for 1 turn**. | 0.3.6+ |
 
 ### Level 9
 | Icon | Spell | Energy | Description | Since |
@@ -118,6 +118,6 @@ Generic feats are available at levels **4, 8, 12, and 16**.
 - **Wisdom is your primary stat.** It drives Divine Grace (saving throws), Sacred Flame damage, Blessed Strike heals, Holy Word damage, and Avatar of Light. Stack it.
 - **Sacred Aura + Blessed Resilience** stack, giving up to **1d4 + 1d6 HP regen per turn** by level 9 — you become very hard to kill in extended fights.
 - **Channel Divinity** is a swing ability: heals your whole party while damaging all enemies at once. Use it when the fight is balanced — it can flip the momentum entirely.
-- **Holy Word** (L7) is your best crowd-control nuke. It hits every enemy and has a stun chance. Use it when you need to buy a turn.
+- **Holy Word** (L7) is your best crowd-control nuke. It hits everyone in a 3x3 area and has a stun chance, so aim it at a cluster (and keep allies out of it). Use it when you need to buy a turn.
 - **Avatar of Light** (L20) combined with high Wisdom turns all your radiation spells into massive damage. Prioritize Wisdom investment heading into late game.
 - The Cleric rewards a patient, reactive playstyle — let passive regen work for you and save high-cost spells like Channel Divinity and Holy Word for pivotal moments.
