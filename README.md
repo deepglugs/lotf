@@ -31,6 +31,7 @@ Your chosen affinity determines which spells and abilities are available as you 
 - [Battle Grid](grid_combat.md) — Isometric grid combat: movement, reach, engagement and area spells
 - [Rest & Camp](rest_system.md) — Rest mechanics and food-based camp recovery
 - [Food & Consumables](food.md) — Consumable items and their effects
+- [LLM Combat AI](llm_combat_ai.md) — Let a language model run combat decisions, including our free trained combat models on Hugging Face ([bf16](https://huggingface.co/deepglugs/lotf-combat-qwen3.5-4b), [NVFP4](https://huggingface.co/deepglugs/lotf-combat-qwen3.5-4b-nvfp4))
 
 ## Extending the Game
 
