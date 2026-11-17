@@ -77,7 +77,16 @@ Squares can carry conditions of their own, shown on the map. They last a number 
 
 - **Melee** attacks reach the 8 squares around you (reach 1).
 - **Touch spells and weapon-delivered spells** are reach 1 too: Heal, Greater Heal, Lay on Hands, Divine Bitch Slap and the smites (Divine Smite, Water Smite and the like).
-- **Ranged weapons and most spells** reach any square. Equipping a bow or firearm turns your basic attack into a ranged attack.
+- **Ranged weapons** have a range *(0.6.10+)*. Equipping a bow or firearm turns your basic attack into a ranged attack. Squares are counted like a king's moves, so diagonals count as 1:
+
+  | Weapon | Normal | Disadvantage | Out of range |
+  |---|---|---|---|
+  | Rifles and bows | 1-7 | 8-9 | 10+ |
+  | AR-15 and Euryale's Rifle | 1-8 | 9-10 | 11+ |
+  | Revolvers, crossbows, the Olympian Javelin, the Whaling Gun | 1-5 | 6-9 | 10+ |
+
+  Ranged actions that don't fire your weapon, such as a thrown net or an elf-shot, use the rifle band.
+- **Spells** reach 9 squares, with no long-range penalty. An aimed area spell must land within 9 squares of the caster.
 - **Close-in weapon moves need a melee weapon** *(0.6.1+)*: the fighter's maneuvers, the smites, Heavenfire Blade, Glacial Strike and Reckless Attack are greyed out while a bow or firearm is equipped. Execute Strike and Sneak Attack follow the weapon instead and shoot with a bow or gun.
 - A few breath attacks reach 2 squares.
 
@@ -87,6 +96,7 @@ Squares can carry conditions of their own, shown on the map. They last a number 
 - **Stepping up** next to an enemy is free, unless that enemy has **Sentinel** (a free attack, and a hit stops your move there) or **Feral Initiative** (a free attack that doesn't stop you) *(0.6.2+)*.
 - Each character gets one free attack (reaction) per round.
 - A **ranged or spell attack** made while an enemy stands next to you rolls with **disadvantage**.
+- A **weapon shot past its normal range** also rolls with disadvantage (see Reach).
 
 ## Area spells
 
