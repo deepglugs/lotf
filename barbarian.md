@@ -45,8 +45,8 @@ Critical strikes deal extra damage dice:
 - Levels 13–16: **+2 extra damage dice**
 - Level 17+: **+3 extra damage dice**
 
-### ![](assets/relentless_rage_icon.webp) Death Warding Rage *(L11 — Passive · 0.3.6+)*
-Once per rage, when you would drop to 0 HP, you drop to **1 HP instead** (requires at least 1 HP remaining).
+### ![](assets/relentless_rage_icon.webp) Death Warding Rage *(L11 — Passive · works from 0.6.10)*
+Once per rage, when you would drop to 0 HP, you drop to **1 HP instead** (requires at least 1 HP remaining). Only while raging. It was described but did nothing before 0.6.10.
 
 ### ![](assets/indomitable_might_icon.webp) Indomitable Might *(L18 — Passive · 0.3.6+)*
 When making a Strength check, you may use your **Strength score itself** instead of the dice roll if it's higher.
