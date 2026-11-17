@@ -61,6 +61,9 @@ Permanently increases **Strength and Constitution by 4**, with an ability score 
 ### ![](assets/taunting_icon.webp) Taunt *(L2+, No energy · 0.3.6+)*
 Challenge all enemies, forcing them to target you for **3 turns**. Use this to protect squishier allies or to set up defensive plays while raging.
 
+### ![](assets/persistent_rage_icon.webp) Persistent Rage *(L15+, Passive · 0.6.10+)*
+Entering **Rage** no longer uses your action: rage and still attack the same turn. Before 0.6.10 this was a generic feat at level 16 that did nothing; it is now a Barbarian-only option.
+
 ---
 
 ## Storm Herald — Affinity Options *(L6+, Affinity-Gated)*
