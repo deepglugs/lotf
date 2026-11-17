@@ -30,6 +30,7 @@ Automatically granted at the listed level.
 | 6 | Extra Attack | One additional action each turn. Succubi already past level 6 get it when the save loads. | 0.6.11+ |
 | 7 | Mount | Melee touch: 1d10 psychic, Horny save at DC +6 (2 stacks). If it lands, the target is **Prone** and **Mounted**. | 0.6.11+ |
 | 20 | Extra Attack (upgrade) | Two additional actions each turn. | 0.6.11+ |
+| 20 | Queen of Lust | Capstone. Enemies who start their turn within 2 squares of you make a Wisdom save or gain **Horny**, and all your Horny DCs are 2 higher. | 0.6.11+ |
 | — | Lust Rage | Granted only when multiclassed with Barbarian (Succubus level 2+). | 0.4.96+ |
 
 Generic feats are also offered at levels 4, 8, 12 and 16.
@@ -61,6 +62,12 @@ paid from any affinity pool.
 | ![](assets/glacial_strike_icon.webp) | Glacial Strike | 3 | 2 Any | Weapon attack with added scaling cold damage. If the target fails a Constitution save you gain a **Glacial Shield**. Melee weapon only *(0.6.1+)*. | 0.4.96+ |
 | ![](assets/transform_icon.webp) | Transform | 3 | — | Change your own sex — male, female or futa. **Camp only**: cast between fights, never in combat (see below). | 0.4.97+ |
 | ![](assets/semen_storm_icon.webp) | Semen Storm | 5 | 5 Lust | Every enemy in the 5x5 makes a Wisdom save or is **Wet** and **Covered in Cum** for 5 turns (2 turns on a success), then a second Wisdom save or gains a stack of **Horny**. The 5x5 turns sticky for 3 rounds: walking onto it costs double movement (no save, no slipping; fliers pass over). Replaces Sleet Storm *(0.6.11+)*; Succubi who already learned Sleet Storm keep it. | 0.6.11+ |
+| ![](assets/lust_bolt_icon.webp) | Lust Bolt | 10 | 2 Lust | Ranged spell attack: 3d8 psychic, plus 1d8 for every stack of **Horny** on the target. | 0.6.11+ |
+| ![](assets/pheromone_cloud_icon.webp) | Pheromone Cloud | 11 | 3 Lust | Aimed 3x3: enemies in it make a Charisma save or gain **Horny**. A pink haze hangs there for 3 rounds; walking in or starting a turn in it is the same save. Fliers breathe it too. | 0.6.11+ |
+| ![](assets/edging_icon.webp) | Edging | 12 | 2 Lust | Wisdom save or **Edged** for 3 turns: they cannot climax however Horny they get, and when it ends they take 1d10 psychic per stack of Horny. | 0.6.11+ |
+| ![](assets/draining_kiss_icon.webp) | Draining Kiss | 13 | 3 Lust | Adjacent: 3d10 psychic, doubled on a Horny target; you heal half the damage dealt. | 0.6.11+ |
+| ![](assets/mass_seduction_icon.webp) | Mass Seduction | 15 | 5 Lust | Every enemy within 3 squares makes a Wisdom save (at disadvantage if Horny) or is **Seduced**: their next turn is an attack on their own nearest adjacent ally. | 0.6.11+ |
+| ![](assets/orgasmic_burst_icon.webp) | Orgasmic Burst | 16 | 5 Lust | Every enemy at half their climax threshold or more climaxes now (not while Edged); each climax deals 2d8 psychic to the enemies next to them. | 0.6.11+ |
 | ![](assets/succubus_invisibility_icon.webp) | Succubus Invisibility | 5 | 2 Lust | Become **Invisible** for 3 turns (see below). | 0.4.96+ |
 | ![](assets/blizzard_icon.webp) | Blizzard | 9 | 8 Any | 8d8 cold damage to everyone in a **3x3** area *(friend or foe, 0.6.5+)* *(0.6.1+)* (Constitution save for half). Meltwater in the area freezes back into ice *(0.6.7+; it used to leave Icy)*. | 0.4.96+ |
 | ![](assets/black_hole_icon.webp) | Black Hole | 14 | Lust + Chaos + Heavenfire | Tri-affinity capstone (requires all three affinities). Psychic and chaos damage to every enemy; all are **Slowed**. | 0.4.96+ |
@@ -82,6 +89,14 @@ throw you off; fail it and they face Mount's Horny save again. It lasts up to 3 
 
 **Covered in Cum** makes all of this hotter. If either of you is covered, the target
 saves at disadvantage, and you make a Horny save of your own against their DC.
+
+## Building to the Finish
+
+The level 10-20 spells feed each other. Stack **Horny** with the touch moves, Pheromone
+Cloud and the Queen's aura; **Lust Bolt** and **Draining Kiss** hit harder the hornier the
+target is. **Edging** holds a target back from climaxing while the stacks keep coming,
+and pays off in damage when it ends. **Orgasmic Burst** then tips everyone who is ready
+over at once, and a crowd that climaxes together hurts itself.
 
 ## Covered in Cum
 
