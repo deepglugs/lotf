@@ -40,19 +40,23 @@ Camp rest is a partial recovery system that scales based on available food. It a
 Camp rest restores resources based on a **calorie ratio** (0.0 to 1.0), where 1.0 represents 1000 kcal of food:
 
 - **Calorie Ratio 0.0** (no food): Conditions/actions reset and HP fully restored; no energy recovery
-- **Calorie Ratio 1.0** (full meal): Maximum recovery (100% HP, 25% energy per type)
+- **Calorie Ratio 1.0** (full meal): Maximum recovery (100% HP; energy per type: 75% on Medium, 50% on Hard)
 - **Values in between** (0.0–1.0): HP always fully restored; energy scaled by ratio
 
 On **Easy** difficulty, all energy types are fully restored regardless of food ratio.
+
+**Heavenfire choices also restore heavenfire.** Every story choice that gives Chrys a Heavenfire
+affinity point fully restores heavenfire energy for Chrys and every party member with a heavenfire
+pool, outside any rest (`restore_party_heavenfire()` in `affinity_notifications.rpy`).
 
 ### Recovery Formula:
 
 | Resource | Maximum Restore | Calculation |
 |----------|-----------------|-------------|
 | HP | 100% of max | `max_hp` (always full) |
-| Lust Energy | Easy: 100%, Medium: 75%, Hard: 25% | `old + (max × pct × ratio)` |
-| Chaos Energy | Easy: 100%, Medium: 75%, Hard: 25% | `old + (max × pct × ratio)` |
-| Heavenfire Energy | Easy: 100%, Medium: 75%, Hard: 25% | `old + (max × pct × ratio)` |
+| Lust Energy | Easy: 100%, Medium: 75%, Hard: 50% | `old + (max × pct × ratio)` |
+| Chaos Energy | Easy: 100%, Medium: 75%, Hard: 50% | `old + (max × pct × ratio)` |
+| Heavenfire Energy | Easy: 100%, Medium: 75%, Hard: 50% | `old + (max × pct × ratio)` |
 
 ### Always Restored:
 - All transient conditions cleared
@@ -79,14 +83,14 @@ character.rest_at_camp(0.0)
 ```
 character.rest_at_camp(0.5)
 # Output: Rests at camp (50% ration): +X HP restored.
-# HP always fully restored; energy scales: 12.5% of each energy type.
+# HP always fully restored; energy scales: 37.5% (Medium) / 25% (Hard) of each energy type.
 ```
 
 **Full meal (1.0):**
 ```
 character.rest_at_camp(1.0)
 # Output: Rests at camp (100% ration): +X HP restored.
-# Maximum recovery: 100% HP, 25% of each energy type.
+# Maximum recovery: 100% HP, 75% (Medium) / 50% (Hard) of each energy type.
 ```
 
 ---
