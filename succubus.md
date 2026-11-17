@@ -54,12 +54,18 @@ paid from any affinity pool.
 | ![](assets/command_icon.webp) | Command | 3 | 1 Any | Wisdom save or be **Stunned** for 2 turns. | 0.4.96+ |
 | ![](assets/glacial_strike_icon.webp) | Glacial Strike | 3 | 2 Any | Weapon attack with added scaling cold damage. If the target fails a Constitution save you gain a **Glacial Shield**. Melee weapon only *(0.6.1+)*. | 0.4.96+ |
 | ![](assets/transform_icon.webp) | Transform | 3 | — | Change your own sex — male, female or futa. **Camp only**: cast between fights, never in combat (see below). | 0.4.97+ |
-| ![](assets/sleet_storm_icon.webp) | Sleet Storm | 5 | 5 Any | Every enemy in the 5x5 makes a Wisdom save or is **Wet** for 5 turns (2 turns on a success). The 5x5 freezes for 3 rounds: double movement, and a Dexterity save to keep your footing walking onto it (fail: Prone, turn over) *(0.6.3+)*. It no longer applies **Icy** *(0.6.7+)*. | 0.4.96+ |
+| ![](assets/semen_storm_icon.webp) | Semen Storm | 5 | 5 Lust | Every enemy in the 5x5 makes a Wisdom save or is **Wet** and **Covered in Cum** for 5 turns (2 turns on a success), then a second Wisdom save or gains a stack of **Horny**. The 5x5 turns sticky for 3 rounds: walking onto it costs double movement (no save, no slipping; fliers pass over). Replaces Sleet Storm *(0.6.11+)*; Succubi who already learned Sleet Storm keep it. | 0.6.11+ |
 | ![](assets/succubus_invisibility_icon.webp) | Succubus Invisibility | 5 | 2 Lust | Become **Invisible** for 3 turns (see below). | 0.4.96+ |
 | ![](assets/blizzard_icon.webp) | Blizzard | 9 | 8 Any | 8d8 cold damage to everyone in a **3x3** area *(friend or foe, 0.6.5+)* *(0.6.1+)* (Constitution save for half). Meltwater in the area freezes back into ice *(0.6.7+; it used to leave Icy)*. | 0.4.96+ |
 | ![](assets/black_hole_icon.webp) | Black Hole | 14 | Lust + Chaos + Heavenfire | Tri-affinity capstone (requires all three affinities). Psychic and chaos damage to every enemy; all are **Slowed**. | 0.4.96+ |
 
 ---
+
+## Covered in Cum
+
+![](assets/covered_in_cum_icon.webp) Left by Semen Storm, for as long as the soaking
+(5 turns, or 2 on a successful save). It has no effect of its own yet; conditions coming
+in later versions build on it. *(0.6.11+)*
 
 ## Succubus Invisibility
 
@@ -103,14 +109,15 @@ never appears in the combat action bar.
 
 ## Tips
 
-- **Soak, then freeze.** Golden Shower (or Sleet Storm) leaves enemies Wet,
+- **Soak, then freeze.** Golden Shower (or Semen Storm) leaves enemies Wet,
   and Wet doubles cold damage. Follow up with Glacial Strike or Blizzard.
 - **Don't soak what you mean to burn.** Wet also gives resistance to heat, so a
   Wet target shrugs off half of your Heat damage-over-time.
 - **Charisma is everything.** Every save you force — Seduce, Command,
   Enthralling Chant, Horny, Invisibility — runs off your Charisma DC.
 - **Stack the lockdown.** Seduce and Command stun single targets; Enthralling
-  Chant and Sleet Storm can each cost a whole group their turns. Between them, a
+  Chant can cost a whole group their turns, and Semen Storm's sticky ground slows
+  them while it softens them up for Horny. Between them, a
   Succubus can keep most of a fight from acting.
 - **Invisibility is an escape, not an opener.** Save it for when you are hurt or
   being focused. Against enemies with high Wisdom it is much less reliable.
