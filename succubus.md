@@ -24,6 +24,8 @@ Automatically granted at the listed level.
 | 2 | Seduce | Single-target stun (Wisdom save). | 0.4.96+ |
 | 4 | Enthralling Chant | Area distraction (Charisma save). | 0.4.96+ |
 | 6 | Lustful Blessing | Buff an ally's Charisma. | 0.4.96+ |
+| 6 | Extra Attack | One additional action each turn. Succubi already past level 6 get it when the save loads. | 0.6.11+ |
+| 20 | Extra Attack (upgrade) | Two additional actions each turn. | 0.6.11+ |
 | — | Lust Rage | Granted only when multiclassed with Barbarian (Succubus level 2+). | 0.4.96+ |
 
 Generic feats are also offered at levels 4, 8, 12 and 16.
