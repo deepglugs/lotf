@@ -19,7 +19,7 @@ These are automatically granted at the listed level.
 | 7 | ![Arcane Deflection](assets/arcane_deflection_icon.webp) | Arcane Deflection | 0.3.6+ |
 | 9 | ![Empowered Spells](assets/empowered_spells_icon.webp) | Empowered Spells | 0.3.6+ |
 | 11 | ![Sorcerous Resilience](assets/sorcerous_resilience_icon.webp) | Sorcerous Resilience | 0.3.6+ |
-| 14 | ![Extra Attack](assets/extra_attack_icon.webp) | Extra Attack | 0.3.6+ |
+| 15 | ![Extra Attack](assets/extra_attack_icon.webp) | Extra Attack | 0.3.6+ (L15 from 0.6.11) |
 | 18 | ![Arcane Supremacy](assets/arcane_supremacy_icon.webp) | Arcane Supremacy | 0.3.6+ |
 | 20 | ![Sorcerous Origin](assets/sorcerous_origin_icon.webp) | Sorcerous Origin | 0.3.6+ |
 
@@ -47,7 +47,7 @@ Passive. Grants damage resistance based on your active affinities:
 - **Chaos** → Radiation resistance
 - **Heavenfire** → Heat resistance
 
-### ![](assets/extra_attack_icon.webp) Extra Attack *(L14 · 0.3.6+)*
+### ![](assets/extra_attack_icon.webp) Extra Attack *(L15 · 0.3.6+; L14 before 0.6.11)*
 Passive. Grants one additional attack per turn.
 
 ### ![](assets/arcane_supremacy_icon.webp) Arcane Supremacy *(L18 · 0.3.6+)*
