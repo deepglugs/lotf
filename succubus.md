@@ -21,10 +21,14 @@ Automatically granted at the listed level.
 | Level | Feature | Notes | Since |
 |-------|---------|-------|-------|
 | 1 | Masturbate | Skip your turn to recover lust energy; enemies may become **Horny**. | 0.4.96+ |
+| 1 | Grope | Melee touch: 1d4 psychic, Horny save at your DC (1 stack). | 0.6.11+ |
 | 2 | Seduce | Single-target stun (Wisdom save). | 0.4.96+ |
+| 3 | Kiss | Melee touch: 1d6 psychic, drains 1d4 lust energy to you, Horny save at DC +2 (1 stack). | 0.6.11+ |
 | 4 | Enthralling Chant | Area distraction (Charisma save). | 0.4.96+ |
+| 5 | Jerk Off | Melee touch: 1d8 psychic, Horny save at DC +4 (2 stacks). | 0.6.11+ |
 | 6 | Lustful Blessing | Buff an ally's Charisma. | 0.4.96+ |
 | 6 | Extra Attack | One additional action each turn. Succubi already past level 6 get it when the save loads. | 0.6.11+ |
+| 7 | Mount | Melee touch: 1d10 psychic, Horny save at DC +6 (2 stacks). If it lands, the target is **Prone** and **Mounted**. | 0.6.11+ |
 | 20 | Extra Attack (upgrade) | Two additional actions each turn. | 0.6.11+ |
 | — | Lust Rage | Granted only when multiclassed with Barbarian (Succubus level 2+). | 0.4.96+ |
 
@@ -63,11 +67,27 @@ paid from any affinity pool.
 
 ---
 
+## The Touch Moves
+
+![](assets/grope_icon.webp) ![](assets/kiss_icon.webp) ![](assets/jerk_off_icon.webp) ![](assets/mount_icon.webp)
+
+Grope, Kiss, Jerk Off and Mount reach only an adjacent enemy and need no attack roll: a
+little psychic damage, then a Wisdom save against your Horny DC, harder at each step
+(+0, +2, +4, +6). Horny already lowers a target's Wisdom saves, so the line escalates:
+grope to open, mount to finish.
+
+**Mount** pins the target: Prone (every attack on them crits) and unable to move, and
+you can't move either. At the start of each of their turns they make a Strength save to
+throw you off; fail it and they face Mount's Horny save again. It lasts up to 3 turns.
+
+**Covered in Cum** makes all of this hotter. If either of you is covered, the target
+saves at disadvantage, and you make a Horny save of your own against their DC.
+
 ## Covered in Cum
 
 ![](assets/covered_in_cum_icon.webp) Left by Semen Storm, for as long as the soaking
-(5 turns, or 2 on a successful save). It has no effect of its own yet; conditions coming
-in later versions build on it. *(0.6.11+)*
+(5 turns, or 2 on a successful save). Touch moves on or by someone covered are harder to
+resist, for both of you (see above). *(0.6.11+)*
 
 ## Succubus Invisibility
 
