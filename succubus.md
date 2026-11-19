@@ -61,7 +61,7 @@ paid from any affinity pool.
 | ![](assets/command_icon.webp) | Command | 3 | 1 Any | Wisdom save or be **Stunned** for 2 turns. | 0.4.96+ |
 | ![](assets/glacial_strike_icon.webp) | Glacial Strike | 3 | 2 Any | Weapon attack with added scaling cold damage. If the target fails a Constitution save you gain a **Glacial Shield**. Melee weapon only *(0.6.1+)*. | 0.4.96+ |
 | ![](assets/transform_icon.webp) | Transform | 3 | — | Change your own sex — male, female or futa. **Camp only**: cast between fights, never in combat (see below). | 0.4.97+ |
-| ![](assets/semen_storm_icon.webp) | Semen Storm | 5 | 5 Lust | Every enemy in the 5x5 makes a Wisdom save or is **Wet** and **Covered in Cum** for 5 turns (2 turns on a success), then a second Wisdom save or gains a stack of **Horny**. The 5x5 turns sticky for 3 rounds: walking onto it costs double movement (no save, no slipping; fliers pass over). Replaces Sleet Storm *(0.6.11+)*; Succubi who already learned Sleet Storm keep it. | 0.6.11+ |
+| ![](assets/semen_storm_icon.webp) | Semen Storm | 5 | 5 Lust | Everyone in the 5x5, **allies included** (and you, unless it is centred on you), makes a Wisdom save or is **Wet** and **Covered in Cum** for 5 turns (2 turns on a success), then a second Wisdom save or gains a stack of **Horny**. The 5x5 turns sticky for 3 rounds: walking onto it costs double movement (no save, no slipping; fliers pass over). Replaces Sleet Storm *(0.6.11+)*; Succubi who already learned Sleet Storm keep it. | 0.6.11+ |
 | ![](assets/lust_bolt_icon.webp) | Lust Bolt | 10 | 2 Lust | Ranged spell attack: 3d8 psychic, plus 1d8 for every stack of **Horny** on the target. | 0.6.11+ |
 | ![](assets/pheromone_cloud_icon.webp) | Pheromone Cloud | 11 | 3 Lust | Aimed 3x3: enemies in it make a Charisma save or gain **Horny**. A pink haze hangs there for 3 rounds; walking in or starting a turn in it is the same save. Fliers breathe it too. | 0.6.11+ |
 | ![](assets/edging_icon.webp) | Edging | 12 | 2 Lust | Wisdom save or **Edged** for 3 turns: they cannot climax however Horny they get, and when it ends they take 1d10 psychic per stack of Horny. | 0.6.11+ |
@@ -152,6 +152,9 @@ never appears in the combat action bar.
   Wet target shrugs off half of your Heat damage-over-time.
 - **Charisma is everything.** Every save you force — Seduce, Command,
   Enthralling Chant, Horny, Invisibility — runs off your Charisma DC.
+- **Keep your friends out of the storm.** Semen Storm soaks and hornies everyone
+  under it, your own party too *(0.6.11+)*. Aim it where only enemies stand, or
+  accept the cost.
 - **Stack the lockdown.** Seduce and Command stun single targets; Enthralling
   Chant can cost a whole group their turns, and Semen Storm's sticky ground slows
   them while it softens them up for Horny. Between them, a
