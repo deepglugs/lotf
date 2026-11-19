@@ -14,7 +14,9 @@ These are automatically granted at the listed level.
 |-------|------|---------|-------|
 | 1 | ![Rage](assets/rage_icon.webp) | Rage | 0.3.6+ |
 | 2 | ![Reckless Attack](assets/reckless_icon.webp) ![Always Ready](assets/danger_sense_icon.webp) | Reckless Attack + Always Ready | 0.3.6+ |
+| 3 | ![Kick](assets/kick_icon.webp) | Kick | 0.6.11+ |
 | 5 | ![Extra Attack](assets/extra_attack_icon.webp) | Extra Attack | 0.3.6+ |
+| 6 | ![Throw](assets/throw_icon.webp) | Throw | 0.6.11+ |
 | 7 | ![Primal Instinct](assets/feral_instinct_icon.webp) | Primal Instinct | 0.3.6+ |
 | 9 | ![Enhanced Critical](assets/brutal_critical_icon.webp) | Enhanced Critical | 0.3.6+ |
 | 11 | ![Death Warding Rage](assets/relentless_rage_icon.webp) | Death Warding Rage | 0.3.6+ |
@@ -33,8 +35,24 @@ Attack with abandon. Gain advantage on melee attack rolls this turn but **grant 
 ### ![](assets/danger_sense_icon.webp) Always Ready *(L2 — Passive · 0.3.6+)*
 Permanent **advantage on Dexterity saving throws** against traps, spells, and visible effects.
 
+### ![](assets/kick_icon.webp) Kick *(L3 — Melee, no energy · 0.6.11+)*
+A melee attack roll with your foot, whatever you hold. On a hit: **1d6 + Strength + a
+quarter of your level**, and the target is knocked **one square straight back**. Then it
+makes a **Strength save** (DC 8 + proficiency + your Strength) or goes **Prone**: every
+attack against a Prone enemy is a critical hit until the start of its next turn. Heavy
+foes save at a bonus; one over four times your carrying capacity (Strength x 15 lb)
+can't be moved.
+
 ### ![](assets/extra_attack_icon.webp) Extra Attack *(L5 · 0.3.6+)*
 Passive. Grants **1 extra attack** per turn.
+
+### ![](assets/throw_icon.webp) Throw *(L6 — Melee, no energy · 0.6.11+)*
+Pick up an adjacent enemy (a melee attack roll), then choose where it lands: any empty
+square, or another enemy's square, **up to 2 from you**. It takes **1d8 + Strength + a
+quarter of your level**. If an enemy is standing there, it catches the throw: **both
+take the damage**, the catcher is knocked **a square further back**, and **each** makes
+a Strength save or goes **Prone**. On an empty square the thrown enemy alone saves.
+Foes too heavy to move (as for Kick) can't be lifted; you slam them instead.
 
 ### ![](assets/feral_instinct_icon.webp) Primal Instinct *(L7 — Passive · 0.3.6+)*
 Permanent **advantage on initiative rolls**. You almost always act first.
