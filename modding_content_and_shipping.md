@@ -280,14 +280,18 @@ disappears:
 |---|---|---|
 | **A mod** | `mods.in/<mod>/images/` | Shipped as-is. `make mods` copies it. |
 | **The base game** | `src_assets/` | **Never `game/images/`** |
+| **A replacement for base-game art** | `game/mods/<pack>/override/images/` | An image pack (Modding Guide, §7). No build, no code. |
 
 `legacy_of_the_fallen/game/images/` is **gitignored and pipeline-generated** —
 `make images` regenerates it from `src_assets/` via `resize_border.py`. Anything
 written there directly is wiped by the next build.
 
 This matters if your mod also improves *existing* character art rather than only
-adding new art. Base-game sprites must be replaced in `src_assets/`, and they
-reach players through a game build — not through your mod folder.
+adding new art. A change to `src_assets/` reaches players only through a game
+build. To replace base-game art from a mod, ship it as an **image pack**
+instead: `game/mods/<pack>/override/images/<name>.webp` replaces
+`images/<name>.webp` while the pack is enabled, with no build and no code
+(Modding Guide, §7).
 
 ---
 

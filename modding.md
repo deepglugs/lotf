@@ -3,7 +3,8 @@
 ![Legacy of the Fallen — Modding Guide](images/modding_hero.webp)
 
 Legacy of the Fallen ships a small **mod framework** that lets you add content —
-items, enemies, whole new areas — **without editing a single existing game
+items, enemies, whole new areas — or swap the game's own art, videos and sounds
+for yours as an **image pack** — all **without editing a single existing game
 file**. This keeps mods self-contained, easy to distribute, and safe against
 game updates.
 
@@ -368,9 +369,52 @@ framed head-to-thigh and bottom-aligned; **item icons** are 96×96 with the
 background removed. For prompt conventions and the generation/rmbg/composite
 pipeline, see the image-generation docs and the project's asset skills.
 
+To *replace* art the game already has, you don't need code at all: see §7,
+Image packs.
+
 ---
 
-## 7. The example mod
+## 7. Image packs (no code)
+
+An image pack replaces any picture, video or sound in the game, or adds new
+art, with no code at all (`game/mods/_image_packs.rpy` does the work).
+
+1. Make a folder under `game/mods/`, e.g. `game/mods/my_pack/`.
+2. Inside it, make an `override/` folder that mirrors `game/`:
+   - `override/images/cera_normal.webp` replaces `game/images/cera_normal.webp`
+   - `override/videos/title_screen.webm` replaces `game/videos/title_screen.webm`
+   - `override/audio/…` works the same way
+3. Optional: a `pack.json` next to `override/`, for the Mod Manager entry:
+
+   ```json
+   {"name": "My Pack", "version": "1.0", "default": true}
+   ```
+
+4. Start the game. The pack is listed in the **Mods** menu on the main menu like
+   any other mod, and switching it on or off takes effect at once (videos and
+   sounds on their next play).
+
+Rules:
+
+- A replacement keeps the original's **exact file name and extension** — a
+  `.webp` replaces a `.webp`; the decoder is picked from the name. Look in
+  `game/images/` (or unpack `archive.rpa` if your copy has one) for the names.
+- Match the original's size: CGs and backgrounds are 2560×1080, sprites are
+  2560×1080 transparent canvases, icons 96×96 (see §6).
+- A file with a name the game doesn't have becomes a **new image** of that name
+  (`override/images/my_cg.webp` → `my_cg`), ready for a code mod to `show`.
+- If two enabled packs replace the same file, the pack whose folder name sorts
+  first wins.
+
+How it works, for code modders: `_image_packs.rpy` sets
+`config.file_open_callback`, which Ren'Py consults first for every file it
+opens — before the game folder and the archives — so `image` definitions and
+direct file paths are both overridden, and a pack works on top of an archived
+build. Toggling a pack in the Mod Manager flushes the image cache.
+
+---
+
+## 8. The example mod
 
 `game/mods/example_mod/example_mod.rpy` — **"Tidepool Hollow"** — is a complete,
 runnable mod that exercises every hook above:
@@ -417,7 +461,7 @@ rather than in one pass:
 
 ---
 
-## 8. Art models — LOTF character LoRAs & merges
+## 9. Art models — LOTF character LoRAs & merges
 
 Mods that add character art need the game's own likenesses. Rather than
 retraining from scratch, this project publishes the models it uses so mod
@@ -558,7 +602,9 @@ combining a character pass with other edits.
 
 ---
 
-## 9. Checklist for a new mod
+## 10. Checklist for a new mod
+
+Replacing existing art only? Skip all of this and make an image pack (§7).
 
 1. Create `game/mods/<your_mod>/<your_mod>.rpy`.
 2. Prefix every name with your mod's name.
