@@ -412,6 +412,28 @@ opens — before the game folder and the archives — so `image` definitions and
 direct file paths are both overridden, and a pack works on top of an archived
 build. Toggling a pack in the Mod Manager flushes the image cache.
 
+### Making a whole pack with an AI agent
+
+The game ships a kit for that in `game/mods/_image_pack/`: `SKILL.md` tells an
+agent (Claude Code, or any agent that can run Python) how to regenerate the art
+in a new look with your own ComfyUI model; `manifest.json` holds a structured,
+model-neutral description of every picture (what it shows, who is in it, the
+setting, composition, lighting, mood, content rating, size; format in
+`schema.json`); `subjects.json` holds the canon look of every character and key
+prop, and a reference-sheet record for each, so the agent can first render a
+sheet per character and then feed it to a model that takes image references;
+`gen_pack.py` drives ComfyUI from a workflow template with placeholders and
+post-processes the results to the game's sizes (sprites cut out onto the
+transparent canvas, icons to 96×96). Point the agent at your server and model:
+
+```
+/image_pack --comfy http://my-box:8188 --model myModel.safetensors --loras friendlysketch:0.8 "soft pencil sketch look"
+```
+
+A full pack is about 2,900 pictures, a day of GPU time; the runner resumes where
+it stopped. Underscore-prefixed folders under `game/mods/` are kits like this
+one, not mods: the Mod Manager does not list them.
+
 ---
 
 ## 8. The example mod
