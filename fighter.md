@@ -83,7 +83,7 @@ Hilt to the skull. On a failed **Constitution** save the target is **Stunned** a
 A ringing blow to the head. On a failed **Wisdom** save the target is **Confused** for 2 turns: disadvantage on attack rolls and ability checks (DC 12 Intelligence save each turn to recover).
 
 ### ![](assets/cleave_icon.webp) Cleave *(L5 · 0.6.1+)*
-One great swing through a **line of three squares**, either the three in front of you or the three behind (you pick the side). Rolls to hit each enemy in the line separately; each one hit takes **full** weapon damage. No saving throw and no condition: it is pure damage.
+One great swing through a **line of three squares** beside you: the three in front of you, the three behind, or the three to either side *(sides 0.6.16+)*; you pick the line. Rolls to hit each enemy in the line separately; each one hit takes **full** weapon damage. No saving throw and no condition: it is pure damage.
 
 ### ![](assets/leg_sweep_icon.webp) Leg Sweep *(L7 · 0.6.0+)*
 A wide, low sweep through the **3x3 area centred on you** (since 0.6.1; in 0.6.0 it hit every enemy) (every square next to you). Rolls to hit each enemy there separately; each one hit takes **half** weapon damage and, on a failed **Dexterity** save (adjusted for weight), is knocked **Prone**.
