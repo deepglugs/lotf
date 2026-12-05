@@ -69,7 +69,7 @@ Growth rather than weather: offered beside the storm spells, and like them a dru
 
 | Unlocks | Icon | Spell | Energy | Description | Since |
 |---------|------|-------|--------|-------------|-------|
-| L1 | ![](assets/renewal_icon.webp) | Renewal | 4 | Plant new growth in an ally's wounds: they heal **1d6 per four levels** (at least 1d6) **+ Wisdom** at the start of each of their next **3 turns**. | 0.6.1+ |
+| L1 | ![](assets/renewal_icon.webp) | Renewal | 4 | Plant new growth in an ally's wounds: they heal **1d6 per four levels** (at least 1d6) **+ Wisdom** at the start of each of their next **3 turns**. Works on a downed ally too (0.6.16+): the growth gets them back up. | 0.6.1+ |
 | L3 | ![](assets/grasping_rice_icon.webp) | Grasping Rice | 5 | The field rises around every enemy: on a failed **Strength** save each is held fast for 2 turns (**Netted**: cannot move, attacks at disadvantage) until it tears free or an ally cuts it loose. | 0.6.1+ |
 
 ---
